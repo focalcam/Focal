@@ -2,9 +2,9 @@
 
 <h1 align="center">Focal</h1>
 <p align="center">For people who hate overprocessed pictures.</p>
-<p align="center"><strong>Android 10+ · v0.1.2 · by kiwilabs</strong></p>
+<p align="center"><strong>Android 10+ · v0.1.3 · by kiwilabs</strong></p>
 
-<p align="center"><a href="https://github.com/vaibhxvvy/Focal/releases/download/v0.1.2/Focal-0.1.2.apk"><strong>Download Focal for Android</strong></a> &nbsp; · &nbsp; <a href="https://github.com/vaibhxvvy/Focal/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/vaibhxvvy/Focal/issues/new">Report a problem</a></p>
+<p align="center"><a href="https://github.com/vaibhxvvy/Focal/releases/download/v0.1.3/Focal-0.1.3.apk"><strong>Download Focal for Android</strong></a> &nbsp; · &nbsp; <a href="https://github.com/vaibhxvvy/Focal/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/vaibhxvvy/Focal/issues/new">Report a problem</a></p>
 
 ![Focal landscape viewfinder with a lens selector, exposure controls and yellow shutter](media/viewfinder.png)
 
@@ -31,6 +31,12 @@ Focal is a rear-camera app for Android. Shoot a RAW negative, make a JPEG you ca
 | Tools | Choose a histogram, zebras, clipping warning or manual focus peaking. These use preview data. |
 
 **XPAN** is Focal’s implementation of the panoramic framing format. It runs inside Focal and does not use a proprietary OPPO or Hasselblad image engine.
+
+## Album in 0.1.3
+
+Pull down to the outlined viewfinder symbol and tap **Album**. **Photos** shows regular images and **RAW** shows DNGs. Tap a thumbnail to open it, or tap **Select** and mark several files in one tab.
+
+**Delete permanently removes the selected files from your phone.** Check the tab and count before confirming. The UI tests cover selection and cancellation. Device-level deletion still needs verification. Use disposable test shots and keep backups of important images.
 
 ## Quick adjustments
 
@@ -60,7 +66,7 @@ Choose a border in **Settings → Frames**. The saved JPEG can include your devi
 
 Package `studio.focal.camera` · release signer `CN=Focal, O=kiwilabs`
 
-[APK SHA-256 checksum](https://github.com/vaibhxvvy/Focal/releases/download/v0.1.2/Focal-0.1.2.apk.sha256)
+[APK SHA-256 checksum](https://github.com/vaibhxvvy/Focal/releases/download/v0.1.3/Focal-0.1.3.apk.sha256)
 
 Signing certificate SHA-256
 
