@@ -2,11 +2,19 @@
 
 <h1 align="center">Focal</h1>
 <p align="center">For people who hate overprocessed pictures.</p>
-<p align="center"><strong>Android 10+ · v0.1.4 · by kiwilabs</strong></p>
+<p align="center"><strong>Android 10+ · v0.1.4 · build 9 · by kiwilabs</strong></p>
 
 <p align="center"><strong>Focal is closed source.</strong> The <a href="third-party/Outfit/OFL.txt">SIL Open Font License 1.1</a> applies only to the bundled Outfit font.</p>
 
 <p align="center"><a href="https://github.com/vaibhxvvy/Focal/releases/download/v0.1.4/Focal-0.1.4.apk"><strong>Download Focal for Android</strong></a> &nbsp; · &nbsp; <a href="https://github.com/vaibhxvvy/Focal/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/vaibhxvvy/Focal/issues/new?template=device.yml">Report device compatibility</a></p>
+
+[![APK downloads for 0.1.4](https://img.shields.io/github/downloads/vaibhxvvy/Focal/v0.1.4/Focal-0.1.4.apk?label=0.1.4%20APK%20downloads&color=f5ff00&style=flat-square)](STATS.md)
+[![Open issues](https://img.shields.io/github/issues-raw/vaibhxvvy/Focal?label=open%20issues&style=flat-square)](https://github.com/vaibhxvvy/Focal/issues)
+[![Bugs](https://img.shields.io/github/issues-raw/vaibhxvvy/Focal/bug?label=bugs&style=flat-square)](https://github.com/vaibhxvvy/Focal/labels/bug)
+[![Feature requests](https://img.shields.io/github/issues-raw/vaibhxvvy/Focal/enhancement?label=feature%20requests&style=flat-square)](https://github.com/vaibhxvvy/Focal/labels/enhancement)
+[![Device reports](https://img.shields.io/github/issues-raw/vaibhxvvy/Focal/device-report?label=device%20reports&style=flat-square)](https://github.com/vaibhxvvy/Focal/labels/device-report)
+
+[Report a bug](https://github.com/vaibhxvvy/Focal/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/vaibhxvvy/Focal/issues/new?template=feature.yml) · [Release statistics](STATS.md)
 
 ![Focal landscape viewfinder with a lens selector, exposure controls and yellow shutter](media/viewfinder.png)
 
@@ -38,7 +46,9 @@ Focal is a rear-camera app for Android. Shoot a RAW negative, make a JPEG you ca
 
 Pull down to the viewfinder symbol and tap **Album**. **Photos** shows regular images and **RAW** shows DNGs. Tap to open and double-tap to zoom.
 
-**In-app deletion is disabled in 0.1.4.** If you have 0.1.3, update before using Album. The previous build included permanent deletion that had only been tested in the interface. We removed the controls and the native Album deletion method pending device testing. Use your phone’s gallery to manage files.
+**Remove from Focal** only hides selected files in this app. Tap **Select**, choose the files, then confirm **Remove from Focal**. Tap **Trash → Select → Restore** to show them again. Trash appears when you have hidden files. The original photos stay in your phone’s gallery, and hiding a JPEG leaves its DNG visible. This does not free storage or protect private images. Clearing app data resets the hidden list.
+
+If you downloaded the earlier 0.1.4 build 6, install build 9 from the link above for these controls. If you have 0.1.3, update before managing photos. That older build included permanent deletion.
 
 ## Quick adjustments
 
@@ -61,7 +71,7 @@ Choose a border in **Settings → Frames**. The saved JPEG can include your devi
 
 [Share a compatibility report](https://github.com/vaibhxvvy/Focal/issues/new?template=device.yml) even if everything works. Include your phone, Android and Focal versions, visible lens labels and whether DNG appears and saves. Select **Unknown** if you don't know the Camera2 hardware level.
 
-On our OPPO Find X9s (CPH2873), we opened the 15 mm, 24 mm and 73 mm equivalent rear cameras and saved DNGs with the main camera. We also tested the signed update from 0.1.3 to 0.1.4 and switched between the Photos and RAW tabs. These are our own checks.
+On our OPPO Find X9s (CPH2873), we opened the 15 mm, 24 mm and 73 mm equivalent rear cameras and saved DNGs with the main camera. We tested hiding a JPEG in Focal, restarting the app and restoring it. Both the original JPEG and DNG remained in Android’s media library with unchanged checksums. These are our own checks.
 
 ## Compatibility and privacy
 

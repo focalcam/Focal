@@ -1,0 +1,28 @@
+name: Report a bug
+description: Report something that went wrong when using Focal.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: This is public. Remove personal details and location metadata before sharing files.
+  - type: input
+    id: phone
+    attributes:
+      label: Phone model, Android version and Focal build
+      placeholder: OPPO Find X9s, Android 17, Focal 0.1.4 build 9
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: Include the selected lens, format and settings if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true

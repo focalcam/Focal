@@ -1,4 +1,5 @@
 name: Camera compatibility
+labels: ["device-report"]
 description: Tell us which lenses and capture formats work on your phone.
 title: "[Device] "
 body:
