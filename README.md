@@ -6,15 +6,15 @@
 
 <p align="center"><strong>Focal is closed source.</strong> The <a href="third-party/Outfit/OFL.txt">SIL Open Font License 1.1</a> applies only to the bundled Outfit font.</p>
 
-<p align="center"><a href="https://github.com/vaibhxvvy/Focal/releases/download/v0.1.4/Focal-0.1.4.apk"><strong>Download Focal for Android</strong></a> &nbsp; · &nbsp; <a href="https://github.com/vaibhxvvy/Focal/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/vaibhxvvy/Focal/issues/new?template=device.yml">Report device compatibility</a></p>
+<p align="center"><a href="https://github.com/focalcam/Focal/releases/download/v0.1.4/Focal-0.1.4.apk"><strong>Download Focal for Android</strong></a> &nbsp; · &nbsp; <a href="https://github.com/focalcam/Focal/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/focalcam/Focal/issues/new?template=device.yml">Report device compatibility</a></p>
 
-[![APK downloads for 0.1.4](https://img.shields.io/github/downloads/vaibhxvvy/Focal/v0.1.4/Focal-0.1.4.apk?label=0.1.4%20APK%20downloads&color=f5ff00&style=flat-square)](STATS.md)
-[![Open issues](https://img.shields.io/github/issues-raw/vaibhxvvy/Focal?label=open%20issues&style=flat-square)](https://github.com/vaibhxvvy/Focal/issues)
-[![Bugs](https://img.shields.io/github/issues-raw/vaibhxvvy/Focal/bug?label=bugs&style=flat-square)](https://github.com/vaibhxvvy/Focal/labels/bug)
-[![Feature requests](https://img.shields.io/github/issues-raw/vaibhxvvy/Focal/enhancement?label=feature%20requests&style=flat-square)](https://github.com/vaibhxvvy/Focal/labels/enhancement)
-[![Device reports](https://img.shields.io/github/issues-raw/vaibhxvvy/Focal/device-report?label=device%20reports&style=flat-square)](https://github.com/vaibhxvvy/Focal/labels/device-report)
+[![APK downloads for 0.1.4](https://img.shields.io/github/downloads/focalcam/Focal/v0.1.4/Focal-0.1.4.apk?label=0.1.4%20APK%20downloads&color=f5ff00&style=flat-square)](STATS.md)
+[![Open issues](https://img.shields.io/github/issues-raw/focalcam/Focal?label=open%20issues&style=flat-square)](https://github.com/focalcam/Focal/issues)
+[![Bugs](https://img.shields.io/github/issues-raw/focalcam/Focal/bug?label=bugs&style=flat-square)](https://github.com/focalcam/Focal/labels/bug)
+[![Feature requests](https://img.shields.io/github/issues-raw/focalcam/Focal/enhancement?label=feature%20requests&style=flat-square)](https://github.com/focalcam/Focal/labels/enhancement)
+[![Device reports](https://img.shields.io/github/issues-raw/focalcam/Focal/device-report?label=device%20reports&style=flat-square)](https://github.com/focalcam/Focal/labels/device-report)
 
-[Report a bug](https://github.com/vaibhxvvy/Focal/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/vaibhxvvy/Focal/issues/new?template=feature.yml) · [Release statistics](STATS.md)
+[Report a bug](https://github.com/focalcam/Focal/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/focalcam/Focal/issues/new?template=feature.yml) · [Release statistics](STATS.md)
 
 ![Focal landscape viewfinder with a lens selector, exposure controls and yellow shutter](media/viewfinder.png)
 
@@ -67,9 +67,13 @@ Choose a border in **Settings → Frames**. The saved JPEG can include your devi
 
 ![Preview of the Focal signature border and frame selector](media/frames.png)
 
+## Testing experimental builds
+
+[**Focal Testers**](https://github.com/focalcam/Focal-Testers) hosts experimental APKs and camera switching reports. Stable build 9 remains the recommended download. Test build 10 adds internet permission for GitHub update checks. Read the installation and rollback notes before switching.
+
 ## Device reports
 
-[Share a compatibility report](https://github.com/vaibhxvvy/Focal/issues/new?template=device.yml) even if everything works. Include your phone, Android and Focal versions, visible lens labels and whether DNG appears and saves. Select **Unknown** if you don't know the Camera2 hardware level.
+[Share a compatibility report](https://github.com/focalcam/Focal/issues/new?template=device.yml) even if everything works. Include your phone, Android and Focal versions, visible lens labels and whether DNG appears and saves. Select **Unknown** if you don't know the Camera2 hardware level.
 
 On our OPPO Find X9s (CPH2873), we opened the 15 mm, 24 mm and 73 mm equivalent rear cameras and saved DNGs with the main camera. We tested hiding a JPEG in Focal, restarting the app and restoring it. Both the original JPEG and DNG remained in Android’s media library with unchanged checksums. These are our own checks.
 
@@ -84,7 +88,7 @@ On our OPPO Find X9s (CPH2873), we opened the 15 mm, 24 mm and 73 mm equivalent 
 
 Package `studio.focal.camera` · release signer `CN=Focal, O=kiwilabs`
 
-[APK SHA-256 checksum](https://github.com/vaibhxvvy/Focal/releases/download/v0.1.4/Focal-0.1.4.apk.sha256)
+[APK SHA-256 checksum](https://github.com/focalcam/Focal/releases/download/v0.1.4/Focal-0.1.4.apk.sha256)
 
 Signing certificate SHA-256
 
