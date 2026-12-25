@@ -2,9 +2,9 @@
 
 <h1 align="center">Focal</h1>
 <p align="center">For people who hate overprocessed pictures.</p>
-<p align="center"><strong>Android 10+ · v0.1 · by kiwilabs</strong></p>
+<p align="center"><strong>Android 10+ · v0.1.2 · by kiwilabs</strong></p>
 
-<p align="center"><a href="https://github.com/vaibhxvvy/Focal/releases/download/v0.1/Focal-0.1.apk"><strong>Download Focal for Android</strong></a> &nbsp; · &nbsp; <a href="https://github.com/vaibhxvvy/Focal/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/vaibhxvvy/Focal/issues/new">Report a problem</a></p>
+<p align="center"><a href="https://github.com/vaibhxvvy/Focal/releases/download/v0.1.2/Focal-0.1.2.apk"><strong>Download Focal for Android</strong></a> &nbsp; · &nbsp; <a href="https://github.com/vaibhxvvy/Focal/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/vaibhxvvy/Focal/issues/new">Report a problem</a></p>
 
 ![Focal landscape viewfinder with a lens selector, exposure controls and yellow shutter](media/viewfinder.png)
 
@@ -15,7 +15,7 @@ Focal is a rear-camera app for Android. Shoot a RAW negative, make a JPEG you ca
 ## First shot
 
 1. Download the APK above, open it on your phone and follow Android’s installation prompts. Grant camera access.
-2. Drag the opening chevron toward the viewfinder. Tap your subject to focus on supported cameras, then press the yellow shutter.
+2. Drag the opening chevron toward the viewfinder. Hold your subject to focus on supported cameras. Tap the viewfinder once or press the shutter to shoot.
 3. Drag the white divider to change the aspect ratio. Pull it all the way up in portrait or left in landscape to open Settings.
 4. Choose **DNG + JPG** if you want both files. Photos are saved in `Pictures/Focal`. Pull down from the top of the viewfinder and tap **Album** to review them.
 
@@ -36,8 +36,8 @@ Focal is a rear-camera app for Android. Shoot a RAW negative, make a JPEG you ca
 
 - Double-tap EV to zero it. Double-tap ISO or Speed to let the camera handle that setting. In Manual the other control stays fixed when priority modes are available.
 - Double-tap a picture in Album to zoom, drag to inspect it and double-tap again to fit. For RAW, HEIF and very large photos, open the original for full detail.
-- JPEG noise reduction offers Off, Light (default, ISO 640+) and Strong (ISO 200+). It leaves DNG sensor data alone. Steady can lower noise on a stationary subject by using a longer exposure. Movement can blur the shot.
-- Settings lets you choose a shutter accent and control sound and haptics separately.
+- Noise reduction offers Off, Light (default) and Strong. It requests camera processing for the viewfinder and processed photos where supported. An additional JPEG pass starts at ISO 640 for Light and ISO 200 for Strong. It leaves DNG sensor data alone. Steady can lower noise on a stationary subject by using a longer exposure. Movement can blur the shot.
+- Choose **Settings → Tap to capture → Off** to prevent accidental shots. The shutter button and long-press focus still work. Focal remembers this choice. You can also select one of eight accents, including red, and control sound and haptics separately.
 
 ## Make your own look
 
@@ -60,7 +60,7 @@ Choose a border in **Settings → Frames**. The saved JPEG can include your devi
 
 Package `studio.focal.camera` · release signer `CN=Focal, O=kiwilabs`
 
-[APK SHA-256 checksum](https://github.com/vaibhxvvy/Focal/releases/download/v0.1/Focal-0.1.apk.sha256)
+[APK SHA-256 checksum](https://github.com/vaibhxvvy/Focal/releases/download/v0.1.2/Focal-0.1.2.apk.sha256)
 
 Signing certificate SHA-256
 
