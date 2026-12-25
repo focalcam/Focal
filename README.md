@@ -27,14 +27,21 @@ Focal is a rear-camera app for Android. Shoot a RAW negative, make a JPEG you ca
 | S / ISO / M | Set shutter speed, ISO, or both. In either priority mode Focal meters the remaining value. |
 | Steady | For still subjects, trade a slower shutter for lower ISO. Brace your phone. Use Normal for moving subjects. |
 | XPAN | Compose in 65:24. The DNG keeps the full sensor image with a suggested crop. Some RAW editors ignore crop metadata. |
-| Focus | Use autofocus, lock focus, or adjust distance manually. MAX selects infinity focus. |
+| Focus | Tap through supported distances (0.5 m, 1.5 m, 5 m and ∞), lock and Auto. Drag Focus for fine control. Double-tap for autofocus. |
 | Tools | Choose a histogram, zebras, clipping warning or manual focus peaking. These use preview data. |
 
 **XPAN** is Focal’s implementation of the panoramic framing format. It runs inside Focal and does not use a proprietary OPPO or Hasselblad image engine.
 
+## Quick adjustments
+
+- Double-tap EV to zero it. Double-tap ISO or Speed to let the camera handle that setting. In Manual the other control stays fixed when priority modes are available.
+- Double-tap a picture in Album to zoom, drag to inspect it and double-tap again to fit. For RAW, HEIF and very large photos, open the original for full detail.
+- JPEG noise reduction offers Off, Light (default, ISO 640+) and Strong (ISO 200+). It leaves DNG sensor data alone. Steady can lower noise on a stationary subject by using a longer exposure. Movement can blur the shot.
+- Settings lets you choose a shutter accent and control sound and haptics separately.
+
 ## Make your own look
 
-Choose five filters for the camera, or select **Off**. Open **Settings → Filters → Focal Playground** to create a look and share it as a `.fcl` file. Import accepts Focal v1 filters up to 16 KB.
+Choose five of 46 built-in looks or your custom filters for the camera, or select **Off**. Open **Settings → Filters → Focal Playground** to create a look and share it as a `.fcl` file. Import accepts Focal v1 filters up to 16 KB.
 
 ![Filters and five camera slots](media/filters.png)
 
