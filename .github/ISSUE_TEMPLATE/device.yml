@@ -1,0 +1,67 @@
+name: Camera compatibility
+description: Tell us which lenses and capture formats work on your phone.
+title: "[Device] "
+body:
+  - type: markdown
+    attributes:
+      value: "Working setups are welcome. This report is public. Leave out serial numbers, IMEIs, location data and personal images."
+  - type: input
+    id: phone
+    attributes:
+      label: Phone manufacturer and model
+      placeholder: OPPO Find X9s (CPH2873)
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version and optional OS skin
+      placeholder: Android version, ColorOS or other skin
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: Focal version
+      placeholder: "0.1.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Camera2 hardware level for the main rear camera
+      description: Choose Unknown if you don't know. No extra app is needed to file a report.
+      options:
+        - Unknown
+        - LEGACY
+        - LIMITED
+        - FULL
+        - LEVEL_3
+        - EXTERNAL
+    validations:
+      required: true
+  - type: dropdown
+    id: raw
+    attributes:
+      label: Does RAW (DNG) appear in Settings and save a file?
+      options:
+        - Visible and saves a DNG
+        - Visible but saving fails
+        - Visible, saving untested
+        - Missing
+        - Could not check
+    validations:
+      required: true
+  - type: textarea
+    id: lenses
+    attributes:
+      label: Which rear lenses appear in Focal?
+      description: Copy the mm labels. Mention which lenses switch successfully, any missing lenses and RAW differences between lenses. If the app will not open, say so here.
+      placeholder: 15 mm, 24 mm and 73 mm. All switch. DNG tested on 24 mm.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: What worked or went wrong?
+      description: Include any steps to reproduce, selected format and lens. No photo uploads needed.

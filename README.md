@@ -2,9 +2,11 @@
 
 <h1 align="center">Focal</h1>
 <p align="center">For people who hate overprocessed pictures.</p>
-<p align="center"><strong>Android 10+ · v0.1.3 · by kiwilabs</strong></p>
+<p align="center"><strong>Android 10+ · v0.1.4 · by kiwilabs</strong></p>
 
-<p align="center"><a href="https://github.com/vaibhxvvy/Focal/releases/download/v0.1.3/Focal-0.1.3.apk"><strong>Download Focal for Android</strong></a> &nbsp; · &nbsp; <a href="https://github.com/vaibhxvvy/Focal/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/vaibhxvvy/Focal/issues/new">Report a problem</a></p>
+<p align="center"><strong>Focal is closed source.</strong> The <a href="third-party/Outfit/OFL.txt">SIL Open Font License 1.1</a> applies only to the bundled Outfit font.</p>
+
+<p align="center"><a href="https://github.com/vaibhxvvy/Focal/releases/download/v0.1.4/Focal-0.1.4.apk"><strong>Download Focal for Android</strong></a> &nbsp; · &nbsp; <a href="https://github.com/vaibhxvvy/Focal/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/vaibhxvvy/Focal/issues/new?template=device.yml">Report device compatibility</a></p>
 
 ![Focal landscape viewfinder with a lens selector, exposure controls and yellow shutter](media/viewfinder.png)
 
@@ -32,11 +34,11 @@ Focal is a rear-camera app for Android. Shoot a RAW negative, make a JPEG you ca
 
 **XPAN** is Focal’s implementation of the panoramic framing format. It runs inside Focal and does not use a proprietary OPPO or Hasselblad image engine.
 
-## Album in 0.1.3
+## Album in 0.1.4
 
-Pull down to the outlined viewfinder symbol and tap **Album**. **Photos** shows regular images and **RAW** shows DNGs. Tap a thumbnail to open it, or tap **Select** and mark several files in one tab.
+Pull down to the viewfinder symbol and tap **Album**. **Photos** shows regular images and **RAW** shows DNGs. Tap to open and double-tap to zoom.
 
-**Delete permanently removes the selected files from your phone.** Check the tab and count before confirming. The UI tests cover selection and cancellation. Device-level deletion still needs verification. Use disposable test shots and keep backups of important images.
+**In-app deletion is disabled in 0.1.4.** If you have 0.1.3, update before using Album. The previous build included permanent deletion that had only been tested in the interface. We removed the controls and the native Album deletion method pending device testing. Use your phone’s gallery to manage files.
 
 ## Quick adjustments
 
@@ -55,6 +57,12 @@ Choose a border in **Settings → Frames**. The saved JPEG can include your devi
 
 ![Preview of the Focal signature border and frame selector](media/frames.png)
 
+## Device reports
+
+[Share a compatibility report](https://github.com/vaibhxvvy/Focal/issues/new?template=device.yml) even if everything works. Include your phone, Android and Focal versions, visible lens labels and whether DNG appears and saves. Select **Unknown** if you don't know the Camera2 hardware level.
+
+On our OPPO Find X9s (CPH2873), we opened the 15 mm, 24 mm and 73 mm equivalent rear cameras and saved DNGs with the main camera. We also tested the signed update from 0.1.3 to 0.1.4 and switched between the Photos and RAW tabs. These are our own checks.
+
 ## Compatibility and privacy
 
 - Android 10 or later. This is an early release tested primarily on the OPPO Find X9s. Lens access, RAW, manual controls and resolutions depend on what each phone exposes through Camera2.
@@ -66,7 +74,7 @@ Choose a border in **Settings → Frames**. The saved JPEG can include your devi
 
 Package `studio.focal.camera` · release signer `CN=Focal, O=kiwilabs`
 
-[APK SHA-256 checksum](https://github.com/vaibhxvvy/Focal/releases/download/v0.1.3/Focal-0.1.3.apk.sha256)
+[APK SHA-256 checksum](https://github.com/vaibhxvvy/Focal/releases/download/v0.1.4/Focal-0.1.4.apk.sha256)
 
 Signing certificate SHA-256
 
@@ -76,4 +84,4 @@ c5b2746db3410db80325671464bbd05d65052283fa75ad43d3e7ed4fa8b97fff
 
 If you used an earlier debug build, Android will reject an in-place update because its signer is different. Back up photos and export custom filters before uninstalling a debug build. Removing it clears app settings.
 
-This repository hosts official binary releases, documentation and issue reports. The source code is private. Outfit is distributed under the [SIL Open Font License](Outfit-license.txt).
+This repository hosts official binary releases, documentation and issue reports. [Outfit font notice](third-party/Outfit/OFL.txt).
