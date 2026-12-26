@@ -1,6 +1,10 @@
 # Focal downloads and feedback
 
-These counters cover APK downloads on GitHub. They exclude checksums. Repeat downloads count, so the numbers do not measure unique users or installs. Badges may be cached.
+[![Stable APK downloads](https://focalcam.pages.dev/downloads/stable.svg)](https://github.com/focalcam/Focal/blob/main/STATS.md) [![Test APK downloads](https://focalcam.pages.dev/downloads/testers.svg)](https://github.com/focalcam/Focal-Testers/releases)
+
+Stable counts APKs from all published, non-prerelease Focal releases. Test counts APKs across all published Focal-Testers builds, including prereleases and OxygenOS variants. Checksums, source archives and drafts are excluded. Repeat downloads count. The totals do not measure unique testers or installs.
+
+Cloudflare checks GitHub on demand with a five-minute cache. If GitHub limits requests, the counters use a [backup snapshot](https://github.com/focalcam/Focal/blob/downloads/counts.json) scheduled every 15 minutes. GitHub and browser caches can delay updates.
 
 | Version | APK downloads |
 | --- | --- |
@@ -11,7 +15,7 @@ These counters cover APK downloads on GitHub. They exclude checksums. Repeat dow
 
 ## Test channel
 
-[![Tester APK downloads](https://img.shields.io/github/downloads/focalcam/Focal-Testers/v0.1.4-build10/Focal-0.1.4-build10.apk?label=Build%2010&style=flat-square)](https://github.com/focalcam/Focal-Testers/releases)
+[All test builds and APKs](https://github.com/focalcam/Focal-Testers/releases) · 
 [Tester issues](https://github.com/focalcam/Focal-Testers/issues)
 
 ## Feedback

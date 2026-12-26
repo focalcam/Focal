@@ -8,7 +8,7 @@
 
 <p align="center"><a href="https://github.com/focalcam/Focal/releases/download/v0.1.4/Focal-0.1.4.apk"><strong>Download Focal for Android</strong></a> &nbsp; · &nbsp; <a href="https://github.com/focalcam/Focal/releases/latest">Release notes</a> &nbsp; · &nbsp; <a href="https://github.com/focalcam/Focal/issues/new?template=device.yml">Report device compatibility</a></p>
 
-[![APK downloads for 0.1.4](https://img.shields.io/github/downloads/focalcam/Focal/v0.1.4/Focal-0.1.4.apk?label=0.1.4%20APK%20downloads&color=f5ff00&style=flat-square)](STATS.md)
+[![Stable APK downloads](https://focalcam.pages.dev/downloads/stable.svg)](https://github.com/focalcam/Focal/blob/main/STATS.md) [![Test APK downloads](https://focalcam.pages.dev/downloads/testers.svg)](https://github.com/focalcam/Focal-Testers/releases)
 [![Open issues](https://img.shields.io/github/issues-raw/focalcam/Focal?label=open%20issues&style=flat-square)](https://github.com/focalcam/Focal/issues)
 [![Bugs](https://img.shields.io/github/issues-raw/focalcam/Focal/bug?label=bugs&style=flat-square)](https://github.com/focalcam/Focal/labels/bug)
 [![Feature requests](https://img.shields.io/github/issues-raw/focalcam/Focal/enhancement?label=feature%20requests&style=flat-square)](https://github.com/focalcam/Focal/labels/enhancement)
