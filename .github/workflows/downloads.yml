@@ -1,0 +1,31 @@
+name: Refresh APK totals
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  release:
+    types: [published]
+permissions:
+  contents: write
+concurrency:
+  group: apk-counts
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Count APKs and update the downloads branch only when totals change
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 .github/counts.py
+          file="repos/$GITHUB_REPOSITORY/contents/counts.json"
+          sha=$(gh api "$file?ref=downloads" --jq .sha)
+          if [ "$sha" != "$(git hash-object counts.json)" ]; then
+            gh api --method PUT "$file" -f branch=downloads -f sha="$sha" \
+              -f message="Refresh APK totals" -f content="$(base64 -w0 counts.json)" --silent
+          fi
