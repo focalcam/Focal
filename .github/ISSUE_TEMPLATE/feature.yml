@@ -7,7 +7,7 @@ body:
     id: use-case
     attributes:
       label: What are you trying to do?
-      description: Share a concrete situation where Focal could work better.
+      description: Share a concrete situation where FocalCam could work better.
     validations:
       required: true
   - type: textarea

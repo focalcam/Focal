@@ -1,5 +1,5 @@
 name: Report a bug
-description: Report something that went wrong when using Focal.
+description: Report something that went wrong when using FocalCam.
 title: "[Bug] "
 labels: ["bug"]
 body:
@@ -9,8 +9,8 @@ body:
   - type: input
     id: phone
     attributes:
-      label: Phone model, Android version and Focal build
-      placeholder: OPPO Find X9s, Android 17, Focal 0.1.4 build 9
+      label: Phone model, Android version and FocalCam build
+      placeholder: OPPO Find X9s, Android 17, FocalCam 0.1.4 build 9
     validations:
       required: true
   - type: textarea
